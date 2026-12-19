@@ -81,7 +81,7 @@ SPA-приложение, разработанное в команде по ме
 * **GitHub:** [SanchesXray](https://github.com/SanchesXray)
 
 ---
-*Статус: Ищу работу / Открыт к предложениям (Frontend Developer)*
+*Статус: Ищу работу / Открыт к предложениям (Junior Frontend Developer)*
 
 <!--
 **SanchesXray/SanchesXray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
