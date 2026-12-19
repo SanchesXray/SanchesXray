@@ -27,12 +27,16 @@
 * JavaScript (ES6+)
 * TypeScript
 * React (React Router, Hooks)
-* HTML5 / CSS3 (Flexbox, Grid, адаптивная и кроссбраузерная верстка)
+* Redux Toolkit
+* HTML5 / CSS3 (Flexbox, Grid, адаптивная и кроссбраузерная верстка, БЭМ)
 
 **Инструменты и тестирование:**
 * Git / GitHub
 * Webpack / Vite
 * Jest / React Testing Library
+* Playwright
+* Storybook
+* GitHub Actions (CI/CD)
 * Figma (верстка по макетам pixel perfect)
 
 **Soft Skills:**
@@ -42,13 +46,39 @@
 
 ---
 
+## 💼 Мои проекты
+
+### 🍔 Stellar Burgers (SPA для заказа бургеров)
+Одностраничное приложение с интерактивным конструктором бургеров, личным кабинетом и лентой заказов.
+* **Стек:** React, TypeScript, Redux Toolkit, React Router, Webpack, Jest, Playwright, GitHub Actions.
+* **Что сделано:** Реализовал конструктор с Drag-and-Drop, модальные окна ингредиентов, корзину и авторизацию. Настроил роутинг и защищенные маршруты.
+* **Тестирование:** Написал юнит-тесты для Redux-редьюсеров (Jest) и E2E-тесты для сценариев заказа (Playwright с перехватом запросов через HAR-моки).
+* **Деплой:** Настроил CI/CD (GitHub Actions) для автоматической сборки и публикации на GitHub Pages.
+* 🔗 **[Live Demo](https://SanchesXray.github.io/stellar-burgers/)** | **[Исходный код](https://github.com/SanchesXray/stellar-burgers)**
+
+### 🤝 SkillSwap (Командная платформа для обмена навыками)
+SPA-приложение, разработанное в команде по методологии Agile/Scrum.
+* **Стек:** React, TypeScript, Redux Toolkit, Tailwind CSS, Storybook, Jest, React Testing Library, GitHub Actions.
+* **Что сделано:** Реализовал страницу регистрации (Шаг 2) с валидацией и счетчиком символов. Написал автотесты для компонентов фильтрации и профиля (Jest, RTL). Создал UI-компоненты в Storybook.
+* **Инженерный вызов:** Реализовал клиентскую эмуляцию бэкенда (localStorage + JSON-моки) для работы демо-версии без реального сервера, что позволило полноценно задеплоить проект на статический хостинг.
+* 🔗 **[Live Demo](https://SanchesXray.github.io/SkillSwap_53_2/)** | **[Исходный код](https://github.com/SanchesXray/SkillSwap_53_2)**
+
+### 🎨 Сложно сосредоточиться (Адаптивная вёрстка)
+Адаптивный лендинг по макету Figma с поддержкой светлой и тёмной темы.
+* **Стек:** HTML5, CSS3 (Flexbox, Grid, CSS-переменные), JavaScript, БЭМ.
+* **Что сделано:** Сверстал лендинг для мобильной, планшетной и десктопной версий (pixel perfect). Реализовал переключение тем через `prefers-color-scheme`.
+* 🔗 **[Live Demo](https://SanchesXray.github.io/slozhno-sosredotochitsya-fd/)** | **[Исходный код](https://github.com/SanchesXray/slozhno-sosredotochitsya-fd)**
+
+---
+
 ## 📫 Как со мной связаться
 
 Я открыт для предложений о работе и интересных проектов!
 
-* **Telegram:** [@sanchesxray]
+* **Telegram:** [@sanchesxray](https://t.me/sanchesxray)
 * **Email:** [sanches.xray@ya.ru](mailto:sanches.xray@ya.ru)
 * **Резюме на hh.ru:** [[Резюме hh.ru](https://krasnodar.hh.ru/resume/74a91df6ff0fb328220039ed1f4947334f4467)]
+* **GitHub:** [SanchesXray](https://github.com/SanchesXray)
 
 ---
 *Статус: Ищу работу / Открыт к предложениям (Frontend Developer)*
