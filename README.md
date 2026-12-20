@@ -69,6 +69,12 @@ SPA-приложение, разработанное в команде по ме
 * **Что сделано:** Сверстал лендинг для мобильной, планшетной и десктопной версий (pixel perfect). Реализовал переключение тем через `prefers-color-scheme`.
 * 🔗 **[Live Demo](https://SanchesXray.github.io/slozhno-sosredotochitsya-fd/)** | **[Исходный код](https://github.com/SanchesXray/slozhno-sosredotochitsya-fd)**
 
+### 🛒 Web-Larёk (Интернет-магазин на TypeScript + MVP)
+Магазин товаров для веб-разработчиков с корзиной и оформлением заказа.
+* **Стек:** TypeScript, Vite, SCSS, ООП, EventEmitter.
+* **Что сделано:** Построил архитектуру по паттерну MVP (Model-View-Presenter), реализовал событийно-ориентированную связь компонентов и валидацию данных покупателя.
+* 🔗 **[Live Demo](https://SanchesXray.github.io/weblarek/)** | **[Исходный код](https://github.com/SanchesXray/weblarek)**
+
 ---
 
 ## 📫 Как со мной связаться
